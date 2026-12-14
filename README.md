@@ -30,3 +30,16 @@ Skill files:
 
 - [`skills/grill-me/SKILL.md`](skills/grill-me/SKILL.md)
 - [`skills/grill-me/agents/openai.yaml`](skills/grill-me/agents/openai.yaml)
+
+### visual-thinking
+
+Use the 6×6 Rule and SQVID to design or review decks, slides, charts, and diagrams. Check the six audience questions across the deck, then choose the visual that best answers each slide’s main question. Adjust the detail, emphasis, and comparisons for the audience.
+
+For example, a launch date calls for a timeline. The decisions that follow a failed launch check call for a flowchart.
+
+```text
+$visual-thinking review this presentation for an executive audience. Identify unanswered questions and suggest specific visual changes.
+```
+
+- [Skill instructions](skills/visual-thinking/SKILL.md)
+- [Interface settings](skills/visual-thinking/agents/openai.yaml)

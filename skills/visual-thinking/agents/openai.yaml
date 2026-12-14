@@ -1,0 +1,7 @@
+interface:
+  display_name: "Visual Thinking"
+  short_description: "Design and review decks and charts with 6×6 and SQVID"
+  default_prompt: "Use $visual-thinking to review this deck and suggest a clearer visual for each slide’s main question."
+
+policy:
+  allow_implicit_invocation: true
