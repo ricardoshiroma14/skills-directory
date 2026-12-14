@@ -33,7 +33,7 @@ Skill files:
 
 ### visual-thinking
 
-Use the 6×6 Rule and SQVID to design or review decks, slides, charts, and diagrams. Check the six audience questions across the deck, then choose the visual that best answers each slide’s main question. Adjust the detail, emphasis, and comparisons for the audience.
+Use the 6×6 Rule and SQVID to design or review decks, slides, charts, and diagrams. Diagnose the decision with the six Ws, check the story across the deck, then choose the visual that best answers each slide’s main question. Use the full SQVID matrix to tailor each visual to the audience.
 
 For example, a launch date calls for a timeline. The decisions that follow a failed launch check call for a flowchart.
 
