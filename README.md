@@ -33,13 +33,15 @@ Skill files:
 
 ### visual-thinking
 
-Use the 6×6 Rule and SQVID to design or review decks, slides, charts, and diagrams. Diagnose the decision with the six Ws, check the story across the deck, then choose the visual that best answers each slide’s main question. Use the full SQVID matrix to tailor each visual to the audience.
+Use Look, See, Imagine, Show to develop and review decks, slides, charts and diagrams. Diagnose the decision with the six Ws, choose a visual with the 6×6 Rule and use SQVID to explore alternatives and tailor the result. Check what draws attention first and test whether a different baseline, segment or denominator changes the conclusion.
 
-For example, a launch date calls for a timeline. The decisions that follow a failed launch check call for a flowchart.
+For example, compare total sales and sales per partner before choosing a region for a pilot. For a formatting request, keep the edit focused on the requested elements.
 
 ```text
 $visual-thinking review this presentation for an executive audience. Identify unanswered questions and suggest specific visual changes.
 ```
 
 - [Skill instructions](skills/visual-thinking/SKILL.md)
+- [Building and comparing visuals](skills/visual-thinking/references/visuals.md)
+- [Decision checks and presentation examples](skills/visual-thinking/references/decisions.md)
 - [Interface settings](skills/visual-thinking/agents/openai.yaml)

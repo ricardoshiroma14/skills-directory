@@ -1,13 +1,22 @@
 ---
 name: visual-thinking
-description: Use when creating, editing or reviewing presentations, slides, charts and diagrams. Diagnose the problem with the six Ws, check the deck’s narrative, choose a visual with the 6×6 Rule and refine it using the SQVID matrix. Use for visual problem-solving, storyboarding, chart selection and slide critiques.
+description: Use when creating, editing or reviewing decks, presentations, slides, charts or diagrams. Apply the six Ws, the 6×6 Rule and SQVID to discover patterns, test conclusions, choose visuals and guide executive decisions. Use for visual problem-solving, storyboarding, chart selection and slide critiques.
 ---
 
 # Visual thinking with the 6×6 Rule and SQVID
 
-Start with what the audience needs to understand or decide. Use the request and source material to identify the audience, intended takeaway and evidence. Respect the requested scope, format and style. Apply this method quietly unless the user wants the reasoning or a review.
+Identify the audience, what they already know and what they need to understand or decide. Respect the requested scope, format and visual identity. Apply the method quietly. Keep framework labels out of audience-facing work unless requested.
 
-## 1. Diagnose the problem with the six Ws
+For a targeted edit, change only the requested elements and check the affected view in context. Preserve data, formulas, links and unrelated content. For a single visual, focus on its primary question. For a whole deck, check all six questions across the story.
+
+## 1. Look, See, Imagine, Show
+
+1. **Look** — Lay out the available evidence side by side. Establish scope, sources, units, periods and baselines. Separate observations, estimates, assumptions and gaps.
+2. **See** — Group related facts. Identify the pattern, the exception and the relationship most likely to change the decision. Check whether the data support the apparent takeaway.
+3. **Imagine** — Consider alternative explanations, scenarios and ways of showing the same evidence. For strategic or ambiguous problems, explore both ends of each SQVID dimension before settling on a view.
+4. **Show** — Choose a framework, tailor it to the audience and make the supported conclusion or open question clear. If the picture reveals a contradiction, return to the evidence and revise the claim.
+
+## 2. Diagnose the problem with the six Ws
 
 Identify the decision or uncertainty behind the request. Choose the primary problem type by what would change the audience's decision. Use secondary questions to expose dependencies or trade-offs. Work from the evidence already available. Ask only for missing information that would materially change the answer.
 
@@ -22,11 +31,11 @@ Identify the decision or uncertainty behind the request. Choose the primary prob
 
 State the central problem in one sentence before choosing a visual. Distinguish a question about how an action changes outcomes from a question about why one option best serves the goal. Keep open decisions open when the audience is choosing principles or criteria.
 
-## 2. Check the story across the deck
+## 3. Challenge the first conclusion
 
-Find where the presentation answers each of the six questions below. Arrange answers in the order that makes the message easiest to follow. Several answers can share a slide. Flag missing evidence instead of inventing it. For a single chart or a targeted edit, focus on the question at hand.
+For consequential decisions, use [Decision checks and presentation examples](references/decisions.md). Test whether a different denominator, time period, segment or baseline changes the answer. Distinguish users, buyers, influencers and approvers. Examine a credible competing explanation and what evidence would overturn the conclusion. Perform the relevant comparisons when data permit. Surface any reversal, material uncertainty or missing evidence.
 
-## 3. Which picture? Use the 6×6 Rule
+## 4. Which picture? Use the 6×6 Rule
 
 Choose the most important question for each visual. Use its corresponding framework as a starting point.
 
@@ -41,9 +50,13 @@ Choose the most important question for each visual. Use its corresponding framew
 
 Use the form that makes the answer clearest. If a plot would require unavailable data, describe the evidence gap and show only what is supported.
 
-## 4. Which version? Apply SQVID
+For construction, redesign or visual review, consult [Building and comparing visuals](references/visuals.md). Combine frameworks when the relationship answers the question better than either view alone. For example, use a time series for quantity over time or a quantified value chain for cost by stage. Split crowded views into aligned panels.
 
-For the chosen visual, consider all five dimensions independently. Mix choices to fit the audience and the message.
+## 5. Which version? Apply SQVID twice
+
+**Explore** how the interpretation changes across the pairs. For a difficult choice, compare at least two materially different views of the same evidence. Check what each reveals and hides. Keep exploratory drafts internal unless alternatives are requested.
+
+**Communicate** by choosing each dimension independently for the audience, purpose and setting. Use the simplest view that preserves the evidence needed for the decision.
 
 - **S — Simple or elaborate?** Decide which details the audience needs to see.
 - **Q — Quality or quantity?** Emphasize defining characteristics or measured values.
@@ -66,8 +79,17 @@ Read across the row for the chosen visual. Use each pair as examples of the two 
 
 For example, show a launch date to executives with a simple milestone timeline. Show delivery teams how to handle a failed launch check with a flowchart of decisions and handoffs. For a comparison of current vendor shares, use ranked bars. For share gains and losses, use a common zero line and label the period and percentage-point changes.
 
-## 5. Check the takeaway
+## 6. Guide the audience
 
-Check whether the story resolves the central uncertainty or makes the remaining decision clear. Read the title and visual together. Verify that the audience can see the answer, that the evidence supports it and that labels, units, periods, baselines and assumptions are clear where relevant. Check that the deck as a whole covers the six questions. Keep the framework labels out of audience-facing material unless requested.
+Check where the deck answers who or what, how much, where, when, how and why. Combine answers on a slide where useful. Arrange them around the decision. Flag gaps without inventing facts or forcing six slides.
+
+For a routine update, lead with the change and its significance in a self-contained view. For an executive decision, guide the audience through the same four steps. Orient them to the baseline, point out the pattern, compare alternatives and close with the recommendation or exact decision still open. Use [the decision walkthrough](references/decisions.md) to plan a live explanation or a standalone pre-read.
+
+## 7. Check visual integrity
+
+- **First glance** — Identify what draws attention first. Use proximity, color, size, orientation, direction, shape and shading deliberately. Remove distractions and ensure the key distinction survives without color.
+- **Evidence** — Compare the headline with what the marks actually show. Check values against sources, units, periods, denominators, baselines, scales and omissions. Label estimates, forecasts and scenarios. Ask how a reasonable reader could be misled and correct that risk.
+- **Continuity** — Keep comparable charts consistent in scale, category order, color meaning and labels. Inspect the rendered result when available for readability, alignment, clipping and overlaps.
+- **Decision** — Read the slide titles in order. Confirm the argument follows from the evidence, the strongest caveat remains visible and the audience knows what to do or decide.
 
 For a critique, prioritize the issues that could change the audience’s understanding. Identify the slide or chart, explain the gap and propose a specific improvement. For a creation or revision request, apply the choices directly to the requested deliverable.
