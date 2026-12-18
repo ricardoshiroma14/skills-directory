@@ -45,3 +45,17 @@ $visual-thinking review this presentation for an executive audience. Identify un
 - [Building and comparing visuals](skills/visual-thinking/references/visuals.md)
 - [Decision checks and presentation examples](skills/visual-thinking/references/decisions.md)
 - [Interface settings](skills/visual-thinking/agents/openai.yaml)
+
+### first-90-days
+
+Use Michael Watkins’s *The First 90 Days* (2003) to plan a transition, review progress or prepare a conversation with a manager. Diagnose each part of the role, choose an early win and identify what can wait. The skill covers all ten chapters through original guidance and examples.
+
+```text
+$first-90-days I’m on day 43. Our partner channel is healthy, but a new integration has one interested customer and a week of engineering time. What should I commit to by day 60, and how should I discuss it with my VP?
+```
+
+- [Skill instructions](skills/first-90-days/SKILL.md)
+- [Diagnosis and early wins](skills/first-90-days/references/diagnosis.md)
+- [Manager conversations and coalitions](skills/first-90-days/references/conversations.md)
+- [Team and progress reviews](skills/first-90-days/references/team-and-progress.md)
+- [Interface settings](skills/first-90-days/agents/openai.yaml)

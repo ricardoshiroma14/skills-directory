@@ -1,0 +1,4 @@
+interface:
+  display_name: "First 90 Days"
+  short_description: "Plan a leadership transition with Michael Watkins’s framework"
+  default_prompt: "Use $first-90-days to diagnose my new role, choose one early win, and prepare my next manager conversation."
