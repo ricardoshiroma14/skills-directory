@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blue Ocean Strategy"
+  short_description: "Find new buyers and test whether an offer can earn a profit"
+  default_prompt: "Use $blue-ocean-strategy to compare our offer with what noncustomers do today, redesign the value curve, and recommend the first test."

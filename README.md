@@ -59,3 +59,18 @@ $first-90-days I’m on day 43. Our partner channel is healthy, but a new integr
 - [Manager conversations and coalitions](skills/first-90-days/references/conversations.md)
 - [Team and progress reviews](skills/first-90-days/references/team-and-progress.md)
 - [Interface settings](skills/first-90-days/agents/openai.yaml)
+
+### blue-ocean-strategy
+
+Use W. Chan Kim and Renée Mauborgne’s *Blue Ocean Strategy* (2005) to explore new demand or challenge a proposed launch. Compare the offer with what noncustomers do today, draw the value curves and decide which activities to cut or fund. Test buyer utility, price, cost and adoption before committing to a rollout. The skill draws on all nine chapters and includes original worked examples.
+
+```text
+$blue-ocean-strategy Small workshops still check their meters by hand. Would a plug-in alert service bring them into the market? Compare it with our installed system, identify what we could remove and propose a test before we fund a launch.
+```
+
+- [Skill instructions](skills/blue-ocean-strategy/SKILL.md)
+- [Noncustomers and the Six Paths](skills/blue-ocean-strategy/references/discovery.md)
+- [Strategy canvas and Four Actions](skills/blue-ocean-strategy/references/canvas.md)
+- [Buyer utility, price, cost and adoption](skills/blue-ocean-strategy/references/viability.md)
+- [Execution, portfolio choices and renewal](skills/blue-ocean-strategy/references/execution.md)
+- [Interface settings](skills/blue-ocean-strategy/agents/openai.yaml)
