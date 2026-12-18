@@ -15,6 +15,40 @@ Write down the decision, the main claim and the observation that would change it
 
 When two views disagree, reconcile the definitions and arithmetic first. If both are valid, explain which question each answers. Preserve the evidence that weakens the recommendation.
 
+## Shape the story around the audience's task
+
+### Lead a team
+
+Show the person or team facing one concrete obstacle. Describe the outcome they should be able to observe. If leadership still needs to choose the destination, put that choice in the title. Once the destination is clear, connect the current state to it with milestones, owners and dependencies. Mark any missing step. One annotated roadmap may suffice.
+
+For a disruption scenario, draw the expected path if current assumptions hold. Mark the event that could change it, branch to a plausible alternative and name the signal that would trigger a response. Label speculative paths as scenarios. Use a schematic if timing or magnitude is unknown.
+
+### Sell an idea or explore a customer's needs
+
+Establish the current problem in the customer's terms. Compare today with the proposed outcome in the same frame. For measurable results, use a chart with comparable baselines. For changes to a system or workflow, use a map or flowchart that highlights the altered connections or handoffs. Distinguish desired results from demonstrated ones.
+
+For live discovery, use **75/25** as a guide. Prepare most of the picture and rehearse it. Leave a meaningful choice or assumption for the customer to complete. Ask what matters most, what is wrong and what is missing. Update the visual with their corrections and confirm the next action. For a pre-read, provide a complete view with assumptions and open questions clearly marked.
+
+### Innovate
+
+Draw the current system and identify what must stay true. Compare improving it with changing a premise. Try one or more moves that could produce genuinely different options.
+
+| Move | Question to try |
+|---|---|
+| Reverse the sequence | What if the last step happened first? |
+| Invert the hierarchy | What if the person closest to the work made the decision? |
+| Test the opposite | What if a default assumption were false? |
+| Combine under a constraint | How could separate functions share one interface or fit a fixed budget? |
+| Remove a component | Which step could disappear while preserving the required outcome? |
+
+Compare feasible ideas against the same baseline and criteria. Name the trade-off, the assumption most likely to fail and a small test that could rule out each option.
+
+### Train
+
+Build a worked example in increasing complexity. Introduce who or what is involved, quantify the relevant measure, locate the pieces, show the sequence, explain the mechanism and summarize why it matters. Combine or reorder views to fit the learner. Keep the people or subject, a supported measure or observable success criterion, and the purpose clear.
+
+Give learners a different case with one important connection or decision left for them. Ask them to complete it and explain their reasoning. Supply a separate answer or check so they can recognize and correct mistakes.
+
 ## Prepare the conversation
 
 - **Routine update** — Lead with what changed, compared with what, and why it matters. Make the chart readable on its own. Keep definitions and material qualifications visible.

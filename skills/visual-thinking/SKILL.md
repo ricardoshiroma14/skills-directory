@@ -1,6 +1,6 @@
 ---
 name: visual-thinking
-description: Use when creating, editing or reviewing decks, presentations, slides, charts or diagrams. Apply the six Ws, the 6×6 Rule and SQVID to discover patterns, test conclusions, choose visuals and guide executive decisions. Use for visual problem-solving, storyboarding, chart selection and slide critiques.
+description: Use when creating, editing or reviewing decks, presentations, slides, charts or diagrams. Apply the six Ws, 6×6 Rule and SQVID to discover patterns, test conclusions and choose visuals. Use for visual problem-solving, executive decisions, strategy roadmaps, sales conversations, innovation workshops, training, storyboarding, chart selection and slide critiques.
 ---
 
 # Visual thinking with the 6×6 Rule and SQVID
@@ -8,6 +8,17 @@ description: Use when creating, editing or reviewing decks, presentations, slide
 Identify the audience, what they already know and what they need to understand or decide. Respect the requested scope, format and visual identity. Apply the method quietly. Keep framework labels out of audience-facing work unless requested.
 
 For a targeted edit, change only the requested elements and check the affected view in context. Preserve data, formulas, links and unrelated content. For a single visual, focus on its primary question. For a whole deck, check all six questions across the story.
+
+## Choose the purpose before the picture
+
+For a new story or a substantial review, identify what the audience should be able to do afterwards. Use the [guidance for each purpose](references/decisions.md) to shape the sequence before choosing individual visuals.
+
+- **Lead** — Show who benefits, the obstacle and what success looks like. Then map the route.
+- **Sell** — Show the customer's current situation and the proposed change. In a live discussion, invite the customer to correct the picture.
+- **Innovate** — Sketch the current approach, challenge a premise and compare alternatives.
+- **Train** — Demonstrate a case, then have the learner complete and explain another.
+
+If purposes overlap, lead with the one that determines the next action. For routine updates and narrow edits, go straight to the requested question or change.
 
 ## 1. Look, See, Imagine, Show
 
@@ -46,9 +57,9 @@ Choose the most important question for each visual. Use its corresponding framew
 | Where? | Map | Anchor on the most prominent feature. Position other elements relative to it in geographic, organizational or conceptual space. |
 | When? | Timeline | Anchor on a start date or deadline. Place events in time and show relevant intervals. |
 | How? | Flowchart | Begin with the initiating action. Trace responses, decisions, branches and consequences. |
-| Why? | Multivariable plot | Name the first variable and relate it to one or more others. Explain the inference or prediction the evidence supports. Distinguish association from causation. |
+| Why? | Multivariable plot or visual equation | To explore variation, name the first variable and plot its relationship with others. To summarize the logic, show how a few labeled factors combine to explain the outcome. Distinguish association from causation. |
 
-Use the form that makes the answer clearest. If a plot would require unavailable data, describe the evidence gap and show only what is supported.
+Distinguish a verified calculation from a conceptual sketch. Label hypotheses and identify what would test them. If a plot requires unavailable data, flag the gap. Never substitute a diagram for missing evidence.
 
 For construction, redesign or visual review, consult [Building and comparing visuals](references/visuals.md). Combine frameworks when the relationship answers the question better than either view alone. For example, use a time series for quantity over time or a quantified value chain for cost by stage. Split crowded views into aligned panels.
 
@@ -77,19 +88,21 @@ Read across the row for the chosen visual. Use each pair as examples of the two 
 | **How?** Flowchart | Key steps / Detailed workflow | Actions / Measured processes | Concept / Implementation | Single process / Alternatives | Redesigned / Existing process |
 | **Why?** Multivariable plot | Two variables / Multiple variables | Patterns / Measurements | Hypothesis / Observed results | Single case / Peer comparison | Shifting relationships / Snapshot |
 
+For a visual equation, apply the same five choices. Show key factors or a detailed model, concepts or measured inputs, a proposed mechanism or verified results, one case or alternatives, and a change or a snapshot. Use a calculation only when the inputs and units support it.
+
 For example, show a launch date to executives with a simple milestone timeline. Show delivery teams how to handle a failed launch check with a flowchart of decisions and handoffs. For a comparison of current vendor shares, use ranked bars. For share gains and losses, use a common zero line and label the period and percentage-point changes.
 
 ## 6. Guide the audience
 
 Check where the deck answers who or what, how much, where, when, how and why. Combine answers on a slide where useful. Arrange them around the decision. Flag gaps without inventing facts or forcing six slides.
 
-For a routine update, lead with the change and its significance in a self-contained view. For an executive decision, guide the audience through the same four steps. Orient them to the baseline, point out the pattern, compare alternatives and close with the recommendation or exact decision still open. Use [the decision walkthrough](references/decisions.md) to plan a live explanation or a standalone pre-read.
+For a routine update, lead with the change and its significance in a self-contained view. For an audience unfamiliar with a metric, connect it to a consequence they recognize and preserve the original units. For an executive decision, guide the audience through the same four steps. Orient them to the baseline, point out the pattern, compare alternatives and close with the recommendation or exact decision still open. Use [the decision walkthrough](references/decisions.md) to plan a live explanation or a standalone pre-read.
 
 ## 7. Check visual integrity
 
 - **First glance** — Identify what draws attention first. Use proximity, color, size, orientation, direction, shape and shading deliberately. Remove distractions and ensure the key distinction survives without color.
 - **Evidence** — Compare the headline with what the marks actually show. Check values against sources, units, periods, denominators, baselines, scales and omissions. Label estimates, forecasts and scenarios. Ask how a reasonable reader could be misled and correct that risk.
 - **Continuity** — Keep comparable charts consistent in scale, category order, color meaning and labels. Inspect the rendered result when available for readability, alignment, clipping and overlaps.
-- **Decision** — Read the slide titles in order. Confirm the argument follows from the evidence, the strongest caveat remains visible and the audience knows what to do or decide.
+- **Decision** — Read the slide titles in order. Confirm the argument follows from the evidence, the strongest caveat remains visible and the audience knows what to do or decide. Could a reader restate the takeaway and its main qualification without the presenter?
 
 For a critique, prioritize the issues that could change the audience’s understanding. Identify the slide or chart, explain the gap and propose a specific improvement. For a creation or revision request, apply the choices directly to the requested deliverable.
