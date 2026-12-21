@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rewired"
+  short_description: "Choose, design, and scale business-led AI initiatives"
+  default_prompt: "Use $rewired to decide which AI workflow to fund first, how to test its value, and when to expand it."

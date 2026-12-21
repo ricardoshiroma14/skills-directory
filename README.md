@@ -74,3 +74,20 @@ $blue-ocean-strategy Small workshops still check their meters by hand. Would a p
 - [Buyer utility, price, cost and adoption](skills/blue-ocean-strategy/references/viability.md)
 - [Execution, portfolio choices and renewal](skills/blue-ocean-strategy/references/execution.md)
 - [Interface settings](skills/blue-ocean-strategy/agents/openai.yaml)
+
+### rewired
+
+Apply the revised and expanded second edition of *Rewired* (2026) by Eric Lamarre, Kate Smaje and Rob Levin with Alex Singla and Alexander Sukharevsky. Decide where to invest, redesign a workflow, or determine whether an AI pilot merits expansion. The skill draws on all 39 chapters and includes a worked cost example and four case comparisons.
+
+```text
+$rewired Our distributors wait six days for a quote, mostly for stock confirmation. Should we automate quoting, improve inventory data, or replace the underlying system? Recommend one quarter of work and tell us how we’ll know it helped.
+```
+
+- [Skill instructions](skills/rewired/SKILL.md)
+- [Domain selection and investment roadmap](skills/rewired/references/roadmap.md)
+- [Workflow redesign and AI decision rights](skills/rewired/references/workflows.md)
+- [Talent, operating models and new ventures](skills/rewired/references/people-and-organization.md)
+- [Technology and data choices](skills/rewired/references/technology-and-data.md)
+- [Pilot economics, adoption and scaling](skills/rewired/references/value-and-scale.md)
+- [LATAM, Toyota, Freeport-McMoRan and DBS cases](skills/rewired/references/cases.md)
+- [Interface settings](skills/rewired/agents/openai.yaml)
