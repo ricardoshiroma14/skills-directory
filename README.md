@@ -2,6 +2,19 @@
 
 Skills that I created or use recurrently.
 
+## How to use the skills
+
+Choose a guide below for three prompts and a worked example. In ChatGPT, select an installed skill with `@` and ask **“How can I use this skill?”** In Codex, use the name in the last column followed by the same question.
+
+| I want to… | Usage guide | Codex |
+| --- | --- | --- |
+| Turn commitments into a daily plan and track replies | [EDGE](skills/edge/How%20To%20Use%20This%20skill/README.md) | `$edge` |
+| Decide what to tackle first in a new role | [First 90 Days](skills/first-90-days/How%20To%20Use%20This%20skill/README.md) | `$first-90-days` |
+| Find out why potential buyers stay away | [Blue Ocean Strategy](skills/blue-ocean-strategy/How%20To%20Use%20This%20skill/README.md) | `$blue-ocean-strategy` |
+| Improve a workflow or decide whether to expand an AI pilot | [Rewired](skills/rewired/How%20To%20Use%20This%20skill/README.md) | `$rewired` |
+| Pick a chart or check a presentation’s argument | [Visual Thinking](skills/visual-thinking/How%20To%20Use%20This%20skill/README.md) | `$visual-thinking` |
+| Challenge a plan one decision at a time | [Grill Me](skills/grill-me/How%20To%20Use%20This%20skill/README.md) | `$grill-me` |
+
 ## Skills
 
 ### grill-me

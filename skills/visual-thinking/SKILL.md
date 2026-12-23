@@ -1,6 +1,6 @@
 ---
 name: visual-thinking
-description: Use when creating, editing or reviewing decks, presentations, slides, charts or diagrams. Apply the six Ws, 6×6 Rule and SQVID to discover patterns, test conclusions and choose visuals. Use for visual problem-solving, executive decisions, strategy roadmaps, sales conversations, innovation workshops, training, storyboarding, chart selection and slide critiques.
+description: Use when creating, editing or reviewing decks, presentations, slides, charts or diagrams. Apply the six Ws, 6×6 Rule and SQVID to discover patterns, test conclusions and choose visuals. Use for visual problem-solving, executive decisions, strategy roadmaps, sales conversations, innovation workshops, training, storyboarding, chart selection and slide critiques. Also answer requests for Visual Thinking usage guidance and example prompts.
 ---
 
 # Visual thinking with the 6×6 Rule and SQVID
@@ -8,6 +8,12 @@ description: Use when creating, editing or reviewing decks, presentations, slide
 Identify the audience, what they already know and what they need to understand or decide. Respect the requested scope, format and visual identity. Apply the method quietly. Keep framework labels out of audience-facing work unless requested.
 
 For a targeted edit, change only the requested elements and check the affected view in context. Preserve data, formulas, links and unrelated content. For a single visual, focus on its primary question. For a whole deck, check all six questions across the story.
+
+## How to use this skill
+
+For “How can I use this skill?” or similar questions about getting started with Visual Thinking, use cases or example prompts, read the [usage guide](<How To Use This skill/README.md>). Answer directly in chat. Explain when it helps, what to share and what to expect. Give two or three copyable prompts tailored to the user’s context, including one they can try immediately. Use the guidance below if the guide is unavailable.
+
+For help alone, stop there. Skip the normal workflow, private data access and any changes. If the user also asks for a task, carry out only the requested work.
 
 ## Choose the purpose before the picture
 

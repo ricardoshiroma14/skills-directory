@@ -1,11 +1,17 @@
 ---
 name: first-90-days
-description: Apply Michael Watkins’s The First 90 Days to a new role, promotion, inherited team or change in mandate. Use for 30/60/90-day plans, transition coaching and reviews, a STARS diagnosis, early wins, manager conversations, stakeholder coalitions and onboarding a new leader. Also use to critique an existing transition plan or recover mid-transition.
+description: Apply Michael Watkins’s The First 90 Days to a new role, promotion, inherited team or change in mandate. Use for 30/60/90-day plans, transition coaching and reviews, a STARS diagnosis, early wins, manager conversations, stakeholder coalitions and onboarding a new leader. Also use to critique an existing transition plan or recover mid-transition. Also answer requests for First 90 Days usage guidance and example prompts.
 ---
 
 # First 90 Days
 
 Help the leader decide where to act, what to learn and whose agreement matters. Give a concrete next move that fits the situation. Use the 2003 framework in Michael Watkins's *The First 90 Days* as the foundation. The questions, examples and output formats here are practical adaptations.
+
+## How to use this skill
+
+For “How can I use this skill?” or similar questions about getting started with First 90 Days, use cases or example prompts, read the [usage guide](<How To Use This skill/README.md>). Answer directly in chat. Explain when it helps, what to share and what to expect. Give two or three copyable prompts tailored to the user’s context, including one they can try immediately. Use the guidance below if the guide is unavailable.
+
+For help alone, stop there. Skip the normal workflow, private data access and any changes. If the user also asks for a task, carry out only the requested work.
 
 ## Start from the actual decision
 

@@ -1,11 +1,17 @@
 ---
 name: edge
-description: Apply the Effective EDGE for Professionals productivity method to process scattered commitments, turn notes and messages into next actions, manage delegated work, plan a day, run a Weekly Recharge, or set up the method across tools. Use for EDGE productivity coaching or workflow design. Exclude Microsoft Edge browser support, edge computing and edge AI.
+description: Apply the Effective EDGE for Professionals productivity method to process scattered commitments, turn notes and messages into next actions, manage delegated work, plan a day, run a Weekly Recharge, or set up the method across tools. Use for EDGE productivity coaching or workflow design. Exclude Microsoft Edge browser support, edge computing and edge AI. Also answer requests for EDGE productivity usage guidance and example prompts.
 ---
 
 # EDGE
 
 Apply **Emptying → Deciding → Grouping → Executing** to the requested scope. Help the user know what to do next, who owes what, and where each commitment lives. For a narrow request, use just the relevant part. Give the decision or work product first.
+
+## How to use this skill
+
+For “How can I use this skill?” or similar questions about getting started with EDGE, use cases or example prompts, read the [usage guide](<How To Use This skill/README.md>). Answer directly in chat. Explain when it helps, what to share and what to expect. Give two or three copyable prompts tailored to the user’s context, including one they can try immediately. Use the guidance below if the guide is unavailable.
+
+For help alone, stop there. Skip the normal workflow, private data access and any changes. If the user also asks for a task, carry out only the requested work.
 
 ## Choose the scope
 

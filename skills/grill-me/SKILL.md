@@ -1,11 +1,17 @@
 ---
 name: grill-me
-description: Use when the user invokes `$grill-me` or asks to be grilled, interviewed, pressure-tested, walked through a decision tree, or interrogated rigorously about a plan. Guides Codex to resolve plan/design decisions one dependency at a time, inspect available project evidence before asking answerable questions, provide numbered options with a recommended answer, and maintain a structured Markdown decision artifact.
+description: Use when the user invokes `$grill-me` or asks to be grilled, interviewed, pressure-tested, walked through a decision tree, or interrogated rigorously about a plan. Guides Codex to resolve plan/design decisions one dependency at a time, inspect available project evidence before asking answerable questions, provide numbered options with a recommended answer, and maintain a structured Markdown decision artifact. Also answer requests for Grill Me usage guidance and example prompts.
 ---
 
 # Grill Me
 
 Run a rigorous but collaborative decision interview. Walk the user's plan as a design tree, resolve dependencies one branch at a time, and preserve the evolving result in a structured Markdown artifact.
+
+## How to use this skill
+
+For “How can I use this skill?” or similar questions about getting started with Grill Me, use cases or example prompts, read the [usage guide](<How To Use This skill/README.md>). Answer directly in chat. Explain when it helps, what to share and what to expect. Give two or three copyable prompts tailored to the user’s context, including one they can try immediately. Use the guidance below if the guide is unavailable.
+
+For help alone, stop there. Skip the normal workflow, private data access and any changes. If the user also asks for a task, carry out only the requested work.
 
 ## Start
 

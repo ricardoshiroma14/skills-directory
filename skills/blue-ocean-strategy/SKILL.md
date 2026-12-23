@@ -1,11 +1,17 @@
 ---
 name: blue-ocean-strategy
-description: Apply W. Chan Kim and Renée Mauborgne’s Blue Ocean Strategy to find new demand, redesign a product, service or business model, or challenge a market creation claim. Use for noncustomers, the Six Paths, strategy canvases and value curves, the Four Actions or ERRC grid, buyer utility, strategic pricing and target cost, the Blue Ocean Idea Index, portfolio reviews, execution hurdles, fair process and renewal.
+description: Apply W. Chan Kim and Renée Mauborgne’s Blue Ocean Strategy to find new demand, redesign a product, service or business model, or challenge a market creation claim. Use for noncustomers, the Six Paths, strategy canvases and value curves, the Four Actions or ERRC grid, buyer utility, strategic pricing and target cost, the Blue Ocean Idea Index, portfolio reviews, execution hurdles, fair process and renewal. Also answer requests for Blue Ocean Strategy usage guidance and example prompts.
 ---
 
 # Blue Ocean Strategy
 
 Help the user decide what to change, who would start buying and whether the business could profit. Apply the original nine-chapter edition of W. Chan Kim and Renée Mauborgne's [*Blue Ocean Strategy*](https://read.amazon.com/?asin=B004OC07F8) (Harvard Business School Press, 2005). Use the authors' [frameworks](https://www.blueoceanstrategy.com/tools/). Treat the prompts, scenarios and decision aids below as practical adaptations. Apply them without requiring access to the book.
+
+## How to use this skill
+
+For “How can I use this skill?” or similar questions about getting started with Blue Ocean Strategy, use cases or example prompts, read the [usage guide](<How To Use This skill/README.md>). Answer directly in chat. Explain when it helps, what to share and what to expect. Give two or three copyable prompts tailored to the user’s context, including one they can try immediately. Use the guidance below if the guide is unavailable.
+
+For help alone, stop there. Skip the normal workflow, private data access and any changes. If the user also asks for a task, carry out only the requested work.
 
 ## Start with the decision
 

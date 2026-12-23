@@ -1,11 +1,17 @@
 ---
 name: rewired
-description: Apply the second edition of McKinsey’s Rewired to choose business domains for technology and AI investment, redesign workflows, assess transformation readiness, plan adoption, or decide whether to scale a pilot. Use for business-led transformation roadmaps, operating models, AI value and governance reviews, or explicit Rewired requests. Skip routine coding, generic strategy questions and unrelated product comparisons.
+description: Apply the second edition of McKinsey’s Rewired to choose business domains for technology and AI investment, redesign workflows, assess transformation readiness, plan adoption, or decide whether to scale a pilot. Use for business-led transformation roadmaps, operating models, AI value and governance reviews, or explicit Rewired requests. Skip routine coding, generic strategy questions and unrelated product comparisons. Also answer requests for Rewired usage guidance and example prompts.
 ---
 
 # Rewired
 
 Help a leader make a decision about changing how work gets done. Connect customer experience and cost per successful outcome. Identify the business owner who can change the work and capture the result.
+
+## How to use this skill
+
+For “How can I use this skill?” or similar questions about getting started with Rewired, use cases or example prompts, read the [usage guide](<How To Use This skill/README.md>). Answer directly in chat. Explain when it helps, what to share and what to expect. Give two or three copyable prompts tailored to the user’s context, including one they can try immediately. Use the guidance below if the guide is unavailable.
+
+For help alone, stop there. Skip the normal workflow, private data access and any changes. If the user also asks for a task, carry out only the requested work.
 
 ## Start with the decision
 
