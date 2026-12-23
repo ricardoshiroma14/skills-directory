@@ -91,3 +91,17 @@ $rewired Our distributors wait six days for a quote, mostly for stock confirmati
 - [Pilot economics, adoption and scaling](skills/rewired/references/value-and-scale.md)
 - [LATAM, Toyota, Freeport-McMoRan and DBS cases](skills/rewired/references/cases.md)
 - [Interface settings](skills/rewired/agents/openai.yaml)
+
+### EDGE
+
+Use the Effective EDGE method to turn scattered messages, meeting notes and ideas into a realistic day or week. Work through Emptying, Deciding, Grouping and Executing with the tools you already use. Keep project outcomes, next actions, delegated work and calendar commitments distinct. The skill works with Microsoft 365, Google Workspace, mixed setups or paper. It requires no particular operating system or app.
+
+```text
+$edge Run a 20-minute Weekly Recharge from these notes and my calendar. Identify what I owe, what I’m waiting for and what needs time next week. Flag conflicts and propose a first action. Make no changes.
+```
+
+- [Skill instructions](skills/edge/SKILL.md)
+- [Setting up EDGE across tools](skills/edge/references/setup.md)
+- [Projects, delegation and communication](skills/edge/references/commitments.md)
+- [Daily planning and Weekly Recharge](skills/edge/references/reviews.md)
+- [Interface settings](skills/edge/agents/openai.yaml)

@@ -1,0 +1,4 @@
+interface:
+  display_name: "EDGE"
+  short_description: "Turn incoming work into actions with Effective EDGE"
+  default_prompt: "Use $edge to process my notes and inbox, identify what I am waiting for, and plan my day around my calendar."
